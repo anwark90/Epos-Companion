@@ -487,6 +487,16 @@ a.store:focus-visible{outline:2px solid var(--night-fg);outline-offset:3px}
 .store small{display:block;font-size:11px;opacity:.75;line-height:1.1}
 .store b{display:block;font-size:16px;line-height:1.15}
 .close .btn-ghost{color:var(--night-fg)}
+.order{display:grid;gap:12px;margin-top:8px;padding-top:24px;border-top:1px solid var(--night-rule);scroll-margin-top:90px}
+.order h3{margin:0;font-size:20px;font-weight:700;color:var(--night-fg)}
+.order p{margin:0;color:var(--night-mute);max-width:52ch}
+.order-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px}
+.contact{display:inline-flex;align-items:center;gap:12px;padding:.7em 1.3em .7em 1em;border-radius:14px;border:1.5px solid var(--night-rule);color:var(--night-fg);text-decoration:none;min-width:0;transition:border-color .15s ease,background-color .15s ease}
+.contact:hover{border-color:var(--night-fg);background:rgba(244,241,234,.05)}
+.contact:focus-visible{outline:2px solid var(--night-fg);outline-offset:3px}
+.contact svg{width:22px;height:22px;flex:none}
+.contact small{display:block;font-size:11px;color:var(--night-mute);line-height:1.1}
+.contact b{display:block;font-size:15px;line-height:1.25;overflow-wrap:anywhere}
 .logo3d{width:min(380px,82%);margin-inline:auto;aspect-ratio:1;perspective:1000px;position:relative}
 .logo3d::after{content:"";position:absolute;left:12%;right:12%;bottom:-9%;height:12%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.5),transparent);filter:blur(8px);z-index:-1}
 .l3{--rx:12deg;--ry:-22deg;--pop:1;position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .25s ease-out}
