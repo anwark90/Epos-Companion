@@ -480,6 +480,9 @@ h2.display{font-size:clamp(2rem,4.3vw,3.5rem)}
 .specrows li span:first-child{color:var(--night-mute)}
 .specrows li i{flex:1;min-width:12px;border-bottom:2px dotted var(--night-rule)}
 .store{display:inline-flex;align-items:center;gap:12px;padding:.7em 1.3em .7em 1em;border-radius:999px;background:var(--night-fg);color:var(--night);text-decoration:none}
+a.store{transition:transform .15s ease,box-shadow .15s ease}
+a.store:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(0,0,0,.25)}
+a.store:focus-visible{outline:2px solid var(--night-fg);outline-offset:3px}
 .store svg{width:24px;height:24px}
 .store small{display:block;font-size:11px;opacity:.75;line-height:1.1}
 .store b{display:block;font-size:16px;line-height:1.15}
